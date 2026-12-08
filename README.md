@@ -7,4 +7,6 @@ Players must complete the puzzles in the correct order. Each puzzle allows only 
 Developer contributions:
   (Park, Jeonghyeon) - did the Coding
     (Poquiz, Lemuel) - did the Readme
-  
+
+Successful program execution:
+<img width="1917" height="1078" alt="image (1)" src="https://github.com/user-attachments/assets/2c5faeda-f161-4b58-9e92-596efb4b8d43" />

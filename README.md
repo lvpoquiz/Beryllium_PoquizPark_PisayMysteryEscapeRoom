@@ -24,4 +24,7 @@ Successful program execution:
 <img width="1917" height="1078" alt="image (1)" src="https://github.com/user-attachments/assets/2c5faeda-f161-4b58-9e92-596efb4b8d43" />
 
 Individual Reflections:
-Park, Jeonghyeon: Abstraction helps me focus on essential details, making problem‑solving clearer. Encapsulation reminds me of the importance of boundaries, protecting data so systems remain stable and predictable. Inheritance shows me the value of reusing existing structures, allowing growth without constantly making another one. Polymorphism teaches me flexibility by showing how different objects can respond uniquely to the same action. Composition reinforces that strong systems are built from simple parts working together. This github collaboration experience reminded me the importance of communication with groupmates and how fun it is to code.
+
+Park, Jeonghyeon:
+
+  Abstraction helps me focus on essential details, making problem‑solving clearer. Encapsulation reminds me of the importance of boundaries, protecting data so systems remain stable and predictable. Inheritance shows me the value of reusing existing structures, allowing growth without constantly making another one. Polymorphism teaches me flexibility by showing how different objects can respond uniquely to the same action. Composition reinforces that strong systems are built from simple parts working together. This github collaboration experience reminded me the importance of communication with groupmates and how fun it is to code.

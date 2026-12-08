@@ -28,3 +28,7 @@ Individual Reflections:
 Park, Jeonghyeon:
 
   Abstraction helps me focus on essential details, making problem‑solving clearer. Encapsulation reminds me of the importance of boundaries, protecting data so systems remain stable and predictable. Inheritance shows me the value of reusing existing structures, allowing growth without constantly making another one. Polymorphism teaches me flexibility by showing how different objects can respond uniquely to the same action. Composition reinforces that strong systems are built from simple parts working together. This github collaboration experience reminded me the importance of communication with groupmates and how fun it is to code.
+
+Poquiz, Lemuel
+  Encapsulation is storing data so it can be used by other methods. Abstraction is focusing on the essential details rather than the minor details. Inheritance is when an child object inherits traits from a parent object. Polymorphism is when different object does different outputs for the same input. Composition is making thing out of smaller things.
+  Working with my pair is very fun but github is kinda hard to navigate for me so i ask help from my pair.
